@@ -8,9 +8,11 @@ yarn-error.log*
 .env
 .env.local
 .env.*.local
+import-export-hub-bf41a-firebase-adminsdk-fbsvc-948debd2b9.json
 
-# Documentation - track all MD files for project docs
-# (excluding node_modules and other generated docs)
+# Documentation
+*.md
+!README.md
 
 
 
